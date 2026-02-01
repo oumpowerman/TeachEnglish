@@ -1,0 +1,7 @@
+{
+  "name": "LingoQuest: English Battle",
+  "description": "A gamified English learning RPG where you defeat monsters by answering language questions. Features adaptive difficulty, rewards, and progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
